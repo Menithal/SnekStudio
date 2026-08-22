@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=3 uid="uid://bnbngqpgx2ir"]
+[gd_scene format=3 uid="uid://bnbngqpgx2ir"]
 
 [ext_resource type="Script" uid="uid://b124xhwos54nl" path="res://Mods/HOTAS/FlightStick/FlightStick.gd" id="1_a63km"]
 [ext_resource type="PackedScene" uid="uid://k1sd3c53yegr" path="res://Mods/HOTAS/FlightStick/Model/flightstick6.glb" id="2_byey2"]

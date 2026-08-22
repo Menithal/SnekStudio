@@ -1,4 +1,4 @@
-[gd_scene load_steps=12 format=3 uid="uid://darjcuhcbhrds"]
+[gd_scene format=3 uid="uid://darjcuhcbhrds"]
 
 [ext_resource type="PackedScene" uid="uid://c8id7cer3p6tx" path="res://Mods/HOTAS/FlightStick/Model/throttle.glb" id="1_1sn4h"]
 
